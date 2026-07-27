@@ -437,8 +437,8 @@ hr{
     color:#fda8bf;
     font-family: 'spacegrotesk', sans-serif;
     position: absolute;
-    bottom: -3px;
-    left: 30px;
+    bottom: -5px;
+    left: 35px;
     text-shadow:
         -3px -3px 0 #090909,
          3px -3px 0 #090909,
@@ -540,7 +540,7 @@ hr{
         padding: 0 16px;
         margin-top: 50px;
     }
-    .item-1, .item-2, .item-3, .item-4, .item-5, .item-6, .item-7, .item-8, .item-9 { height: 250px; }
+    .item-1, .item-2, .item-3, .item-4, .item-5, .item-6, .item-7, .item-8, .item-9 { height: 300px; }
 
     .study-item {
         flex-direction: column;
